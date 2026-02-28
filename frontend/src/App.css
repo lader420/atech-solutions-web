@@ -1,0 +1,175 @@
+/* TechFix Pro - Custom Styles */
+
+/* Remove default centering */
+.App {
+    min-height: 100vh;
+}
+
+/* Sidebar styles */
+.sidebar {
+    @apply fixed left-0 top-0 h-full w-64 bg-card border-r border-border z-40;
+}
+
+.sidebar-collapsed {
+    @apply w-16;
+}
+
+/* Main content area */
+.main-content {
+    @apply ml-64 min-h-screen;
+}
+
+.main-content-collapsed {
+    @apply ml-16;
+}
+
+/* Kanban board */
+.kanban-board {
+    @apply flex gap-4 overflow-x-auto pb-4;
+    min-height: calc(100vh - 200px);
+}
+
+.kanban-column {
+    @apply flex-shrink-0 w-80 bg-muted/30 rounded-lg p-3;
+}
+
+/* Stepper styles */
+.stepper {
+    @apply flex items-center justify-between mb-8;
+}
+
+.stepper-item {
+    @apply flex items-center;
+}
+
+.stepper-circle {
+    @apply w-10 h-10 rounded-full flex items-center justify-center font-mono font-bold text-sm border-2 transition-colors;
+}
+
+.stepper-circle-active {
+    @apply bg-primary text-primary-foreground border-primary;
+}
+
+.stepper-circle-completed {
+    @apply bg-green-500 text-white border-green-500;
+}
+
+.stepper-circle-pending {
+    @apply bg-muted text-muted-foreground border-muted-foreground/30;
+}
+
+.stepper-line {
+    @apply flex-1 h-0.5 mx-2;
+}
+
+.stepper-line-completed {
+    @apply bg-green-500;
+}
+
+.stepper-line-pending {
+    @apply bg-muted-foreground/30;
+}
+
+/* Timeline styles */
+.timeline {
+    @apply relative pl-8 space-y-6;
+}
+
+.timeline::before {
+    content: '';
+    @apply absolute left-3 top-0 bottom-0 w-0.5 bg-border;
+}
+
+.timeline-item {
+    @apply relative;
+}
+
+.timeline-dot {
+    @apply absolute -left-5 w-4 h-4 rounded-full border-2 bg-background;
+}
+
+.timeline-dot-active {
+    @apply border-primary bg-primary;
+}
+
+.timeline-dot-completed {
+    @apply border-green-500 bg-green-500;
+}
+
+/* Card hover effects */
+.order-card {
+    @apply transition-transform hover:scale-[1.01];
+}
+
+/* Button ripple effect */
+.btn-ripple {
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-ripple::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    transition: width 0.3s, height 0.3s;
+}
+
+.btn-ripple:active::after {
+    width: 200px;
+    height: 200px;
+}
+
+/* Hero section gradient */
+.hero-gradient {
+    background: linear-gradient(135deg, hsl(var(--primary) / 0.1) 0%, transparent 50%);
+}
+
+/* Loading skeleton pulse */
+.skeleton-pulse {
+    @apply animate-pulse bg-muted rounded;
+}
+
+/* Form input focus ring */
+input:focus, select:focus, textarea:focus {
+    @apply ring-2 ring-primary/20 border-primary outline-none;
+}
+
+/* Table hover rows */
+.table-row-hover:hover {
+    @apply bg-muted/50;
+}
+
+/* Modal backdrop */
+.modal-backdrop {
+    @apply fixed inset-0 bg-black/50 backdrop-blur-sm z-50;
+}
+
+/* Notification badge */
+.notification-badge {
+    @apply absolute -top-1 -right-1 w-5 h-5 bg-destructive text-destructive-foreground text-xs rounded-full flex items-center justify-center;
+}
+
+/* WhatsApp button */
+.whatsapp-btn {
+    @apply inline-flex items-center gap-2 px-3 py-1.5 bg-green-500 hover:bg-green-600 text-white rounded-md text-sm font-medium transition-colors;
+}
+
+/* PDF ticket styles */
+.ticket-preview {
+    @apply bg-white text-black p-4 font-mono text-sm;
+    width: 80mm;
+}
+
+.ticket-preview h3 {
+    @apply text-center font-bold text-base mb-2;
+}
+
+.ticket-preview .divider {
+    @apply border-t border-dashed border-gray-400 my-2;
+}

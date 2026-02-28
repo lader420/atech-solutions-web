@@ -1,0 +1,98 @@
+{
+  "timestamp": "2026-01-12T07:28:01.590916",
+  "total_tests": 18,
+  "passed_tests": 18,
+  "success_rate": 100.0,
+  "test_details": [
+    {
+      "test": "User Registration",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Register for Login Test",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "User Login",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Get Current User",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Create Service",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Get All Services",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Get Service by ID",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Update Service",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Delete Service",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Create Service for Order",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Create Order",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Get All Orders",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Get Order by ID",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Update Order Status",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Add Order Log",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Public Order Tracking",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Get Order Statuses",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Get Dashboard Stats",
+      "success": true,
+      "details": "Status: 200"
+    }
+  ]
+}
